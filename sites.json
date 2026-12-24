@@ -1,0 +1,11 @@
+[
+  {
+    "host": "tiktok.com",
+    "desktop": true,
+    "video": true,
+    "minIntervalMs": 60,
+    "markerSize": 28,
+    "css": "[data-e2e=\"room-chat-like-btn\"]{transform:scale(2.6)!important;transform-origin:100% 100%!important;position:relative!important;z-index:2147483647!important}",
+    "note": "tiktok"
+  }
+]
